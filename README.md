@@ -1,2 +1,3 @@
-# waffen-quiz
-Webseite zur App §7 Waffen-Quiz
+# §7 Waffen-Quiz – Webseite
+
+Start, Support, Datenschutz und Impressum für den App Store. Kein App-Code in diesem Repo.
